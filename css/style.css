@@ -2,12 +2,36 @@
    display: grid; 
    height: 100vh;
    gap: 5px;
-   grid-template-columns: 20% 20% 20% 20%;
-   grid-template-rows: 15% 75% 10%;
+   grid-template-columns: 2fr 1fr;
+   grid-template-rows: 15% 20% 55% 10%;
    grid-template-areas:
    'nav nav'
    'sctn1 as'
    'sctn2 as'
+   'ft ft'
+}
+
+#container2 {
+    display: grid; 
+   height: 100vh;
+   gap: 5px;
+   grid-template-columns: 100%;
+   grid-template-rows: 15% 75% 10%;
+   grid-template-areas:
+   'nav'
+   'main'
+   'ft'
+}
+
+#container3 {
+    display: grid; 
+   height: 100vh;
+   gap: 5px;
+   grid-template-columns: 1fr 2fr;
+   grid-template-rows: 15% 75% 10%;
+   grid-template-areas:
+   'nav nav'
+   'as sctn_jobba'
    'ft ft'
 }
 
@@ -36,6 +60,11 @@ nav {
 
 .sctn2 {
     grid-area: sctn2;
+    background-color: rgb(255, 255, 237);
+}
+
+.sctn_jobba {
+    grid-area: sctn_jobba;
     background-color: rgb(255, 255, 237);
 }
 
