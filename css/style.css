@@ -39,11 +39,31 @@ body {
     background-color: rgb(182, 229, 239);
 }
 
+h1 {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style:normal;
+  font-size: 25px;
+  color: rgb(255, 107, 129);
+  margin: 0;
+}
+
+
+.brödtext {
+  font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem;
+  color: rgb(18, 67, 83);
+}
+
+
+
 nav {
     grid-area: nav;
     background-color: rgb(255, 255, 237);
     display: flex;
-
+    border-radius: 5px;
 }
 
 .nav_links {
@@ -53,32 +73,56 @@ nav {
     width: 50vw;
 }
 
+a {
+    color: rgb(18, 67, 83);
+}
+
 .sctn1 {
     grid-area: sctn1;
     background-color: rgb(255, 255, 237);
+    padding: 10px;
+    border-radius: 5px;
 }
 
 .sctn2 {
     grid-area: sctn2;
     background-color: rgb(255, 255, 237);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.sctn2 img {
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+    object-position: center 30%;
+    border-radius: 5px;
 }
 
 .sctn_jobba {
     grid-area: sctn_jobba;
     background-color: rgb(255, 255, 237);
+    padding: 10px;
+    border-radius: 5px;
 }
 
 aside {
     grid-area: as;
     background-color: rgb(255, 255, 237);
+    padding: 10px;
+    border-radius: 5px;
 }
 
 footer {
     grid-area: ft;
     background-color: rgb(255, 255, 237);
+    padding: 10px;
+    border-radius: 5px;
 }
 
 main {
     grid-area: main;
     background-color: rgb(255, 255, 237);
+    padding: 10px;
+    border-radius: 5px;
 }
