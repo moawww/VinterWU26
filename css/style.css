@@ -49,32 +49,53 @@ h1 {
 }
 
 
+h3 {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style:normal;
+  font-size: 16px;
+  color: rgb(255, 107, 129);
+  margin: 0;
+}
+
 .brödtext {
   font-family: "Varela Round", sans-serif;
   font-weight: 400;
   font-style: normal;
   font-size: 1rem;
   color: rgb(18, 67, 83);
+  line-height: 25px;
 }
-
-
 
 nav {
     grid-area: nav;
     background-color: rgb(255, 255, 237);
     display: flex;
+    justify-content: space-eve;
     border-radius: 5px;
 }
 
 .nav_links {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
     padding: 50px;
-    width: 50vw;
+    width: 80%;
+    color: rgb(18, 67, 83);
 }
 
-a {
+a:link {
     color: rgb(18, 67, 83);
+}
+
+a:hover {
+    color: rgb(255, 107, 129);
+    transform: scale(105%);
+    transition: 1s;
+
+}
+
+a:active {
+    color: rgb(255, 107, 129);
 }
 
 .sctn1 {
@@ -118,11 +139,92 @@ footer {
     background-color: rgb(255, 255, 237);
     padding: 10px;
     border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon {
+    width: 40px;
+    padding: 10px;
+}
+
+.icon_large {
+    width: 90px;
+    padding: 10px;
 }
 
 main {
     grid-area: main;
     background-color: rgb(255, 255, 237);
     padding: 10px;
+    border-radius: 5px;
+}
+
+.card_container {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background-color: rgb(182, 229, 239);
+    width: 30%;
+    height: 90%;
+    margin: 15px;
+    border-radius: 25px;
+    border: solid;
+    border-color: rgb(182, 229, 239);
+}
+
+.card_img {
+    height: 50%;
+    background-size: cover;
+    margin-bottom: 15px;
+    border-radius: 25px 25px 0 0;
+}
+
+.card1 {
+    background-image: url(../img/scoop_pink.png);
+}
+
+.card2 {
+    background-image: url(../img/scoop_white.png);
+}
+
+.card3 {
+    background-image: url(../img/scoop_blue.png);
+}
+
+.card h1 {
+    padding-left: 10px;
+    padding-right: 10px;
+    color: rgb(18, 67, 83);
+}
+
+.card p {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.card a {
+    background-color: rgb(18, 67, 83);
+    font-family: "Lobster", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 16px;
+    color: rgb(255, 107, 129);
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 50px 100px;
+    border-radius: 25px;
+    
+}
+
+.sctn_jobba_img {
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
     border-radius: 5px;
 }
