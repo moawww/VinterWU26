@@ -43,13 +43,13 @@ h1 {
   font-family: "Lobster", sans-serif;
   font-weight: 400;
   font-style:normal;
-  font-size: 25px;
+  font-size: 50px;
   color: rgb(255, 107, 129);
   margin: 0;
 }
 
 
-h3 {
+h2 {
   font-family: "Lobster", sans-serif;
   font-weight: 400;
   font-style:normal;
@@ -71,7 +71,6 @@ nav {
     grid-area: nav;
     background-color: rgb(255, 255, 237);
     display: flex;
-    justify-content: space-eve;
     border-radius: 5px;
 }
 
@@ -212,13 +211,14 @@ main {
     font-family: "Lobster", sans-serif;
     font-weight: 400;
     font-style:normal;
-    font-size: 16px;
+    font-size: 2rem;
     color: rgb(255, 107, 129);
     padding: 15px 20px;
     display: block;
     text-align: center;
-    margin: 50px 100px;
+    margin: 20px 100px;
     border-radius: 25px;
+
     
 }
 
